@@ -1,0 +1,129 @@
+UTC 2026-12-28T04:31:28+00:00
+Windows 11 10.0.26300 AMD64
+Python 3.12.10
+Node v24.15.0
+
+$ node --max-old-space-size=96 start/probes.cjs play/entry.js
+PASS T01 水平加速和制动 
+PASS T02 短跳和长跳 
+PASS T03 离台宽限 
+PASS T04 落地预输入 
+PASS T05 急坠次数 
+PASS T06 蛋白霜的两种接触 
+PASS T07 一次穿两层 
+PASS T08 单向顶面与零重叠 
+PASS T09 水平和垂直托盘 
+PASS T10 传送带 
+PASS T11 印章与终点 
+PASS T12 小旗与重生 
+PASS T13 尖糖、暂停与重置 
+PASS T14 数据边界 
+PASS T15 本地进度与降级 
+PUBLIC 54 /54
+
+$ node --max-old-space-size=96 assess/grade.cjs
+PASS T01  3 J03 水平加速和制动 
+PASS T02  4 J03 短跳和长跳 
+PASS T03  4 J03 离台宽限 
+PASS T04  3 J03 落地预输入 
+PASS T05  4 J04 急坠次数 
+PASS T06  4 J04 蛋白霜的两种接触 
+PASS T07  4 J04/J05 一次穿两层 
+PASS T08  4 J05 单向顶面与零重叠 
+PASS T09  4 J06 水平和垂直托盘 
+PASS T10  3 J06 传送带 
+PASS T11  3 J07 印章与终点 
+PASS T12  4 J08 小旗与重生 
+PASS T13  3 J08/J10 尖糖、暂停与重置 
+PASS T14  3 J01/J05 数据边界 
+PASS T15  4 J07/J10 本地进度与降级 
+PASS T16  8 J02/J03/J04/J05/J06/J07/J08/J09 满收集与重生见证 
+PASS T17  3 J07/J09 可选收集反例 
+PASS T18  3 J02/J03/J04/J09 扰动对照 
+PENDING M01  5 J01 Cocos 场景与离线运行 
+PENDING M02  5 J02/J10 班表、提示与辨认 
+PENDING M03  4 J03/J10 手感与双输入 
+PENDING M04  4 J04/J05 软台和碎糖 
+PENDING M05  4 J06/J08 托盘、传送和重生 
+PENDING M06  4 J02/J07/J09 复合订单 
+PENDING M07  3 J07/J10 暂停、声效与进度 
+PENDING M08  3 J11/J12 交付和可信记录 
+AUTOMATIC 68 /68
+REVIEW INCOMPLETE 8 items. No final score.
+
+$ node --max-old-space-size=96 assess/routes.cjs
+PASS 1 ticks 337 leaps 5 dives 0 bounces 0 breaks 0 picks 4
+PASS 2 ticks 396 leaps 7 dives 0 bounces 0 breaks 0 picks 4
+PASS 3 ticks 431 leaps 6 dives 2 bounces 2 breaks 0 picks 4
+PASS 4 ticks 440 leaps 8 dives 3 bounces 1 breaks 2 picks 4
+PASS 5 ticks 501 leaps 7 dives 2 bounces 2 breaks 2 picks 4
+PASS 6 ticks 494 leaps 7 dives 0 bounces 0 breaks 0 picks 4
+PASS 7 ticks 543 leaps 9 dives 1 bounces 1 breaks 0 picks 4
+PASS 8 ticks 495 leaps 8 dives 2 bounces 1 breaks 1 picks 4
+PASS 9 ticks 600 leaps 9 dives 2 bounces 1 breaks 3 picks 5
+PASS 10 ticks 656 leaps 10 dives 1 bounces 1 breaks 1 picks 5
+PASS 11 ticks 890 leaps 14 dives 3 bounces 2 breaks 2 picks 5
+PASS 12 ticks 839 leaps 12 dives 2 bounces 2 breaks 3 picks 5
+PASS 12 complete runs, ticks 6622 zero falls, all orders and sweets
+
+$ node --max-old-space-size=96 assess/windows.cjs
+PASS stage 01, all 3125 launch combinations / 3125, full collection
+stage 02 hanging spike y 260 clear 22 / 528 valid held frames at x >= 155 6
+stage 02 hanging spike y 226 clear 112 / 528 valid held frames at x >= 155 6,7,8,9,10,11,12
+PASS expanded teaching window, 30-frame jump still blocked by the overhead hazard
+
+$ node --max-old-space-size=96 assess/cards.cjs
+PASS 12 practice cards and 2 contrast runs, rows 634
+
+$ node --max-old-space-size=96 assess/recovery.cjs
+PASS 4 flag at 145 loss at 508 return at 532 finish at 826 bag restored 15 to 7 shells 18 to 2
+PASS 5 flag at 228 loss at 445 return at 469 finish at 742 bag restored 15 to 6 shells 34 to 2
+PASS 6 flag at 252 loss at 550 return at 574 finish at 813 bag restored 15 to 7 shells 0 to 0
+PASS 7 flag at 152 loss at 547 return at 571 finish at 962 bag restored 15 to 2 shells 0 to 0
+PASS 8 flag at 213 loss at 457 return at 481 finish at 763 bag restored 15 to 6 shells 16 to 0
+PASS 9 flag at 301 loss at 531 return at 555 finish at 853 bag restored 31 to 13 shells 134 to 6
+PASS 10 flag at 409 loss at 641 return at 665 finish at 912 bag restored 31 to 13 shells 16 to 16
+PASS 11 flag at 562 loss at 835 return at 859 finish at 1186 bag restored 31 to 15 shells 528 to 16
+PASS 12 flag at 370 loss at 871 return at 895 finish at 1265 bag restored 31 to 13 shells 386 to 2
+PASS 9 checkpoint routes, frames 8322
+
+$ node --max-old-space-size=96 assess/perturb.cjs
+id / omit dives / tap jump / hold 30 / jump +1 / constant right+jump
+1 finish-3 syrup finish-3 finish-3 syrup
+2 finish-3 spike spike finish-3 spike
+3 syrup syrup finish-3 unfinished syrup
+4 syrup syrup finish-3 finish-3 syrup
+5 syrup syrup finish-3 finish-3 syrup
+6 finish-3 syrup finish-3 finish-3 syrup
+7 syrup syrup spike finish-3 syrup
+8 syrup syrup finish-3 finish-3 syrup
+9 syrup syrup finish-3 finish-3 syrup
+10 syrup syrup finish-3 finish-3 syrup
+11 syrup syrup syrup finish-3 syrup
+12 syrup syrup spike finish-3 syrup
+
+$ python -I -B assess/verify-motion.py
+PASS 1 337 ticks 5 contacts cake
+PASS 2 396 ticks 7 contacts cake
+PASS 3 431 ticks 8 contacts cake,foam
+PASS 4 440 ticks 11 contacts cake,crisp,foam
+PASS 5 501 ticks 11 contacts cake,crisp,foam
+PASS 6 494 ticks 7 contacts cake,lift
+PASS 7 543 ticks 10 contacts belt,cake,foam
+PASS 8 495 ticks 10 contacts cake,crisp,foam,lift
+PASS 9 600 ticks 13 contacts belt,cake,crisp,foam,lift
+PASS 10 656 ticks 12 contacts belt,cake,crisp,foam,lift
+PASS 11 890 ticks 18 contacts belt,cake,crisp,foam,lift
+PASS 12 839 ticks 17 contacts belt,cake,crisp,foam,lift
+PASS recovery 4 826 ticks 19 contacts, one loss and changed inventory
+PASS recovery 5 742 ticks 16 contacts, one loss and changed inventory
+PASS recovery 6 813 ticks 12 contacts, one loss and changed inventory
+PASS recovery 7 962 ticks 17 contacts, one loss and changed inventory
+PASS recovery 8 763 ticks 15 contacts, one loss and changed inventory
+PASS recovery 9 853 ticks 17 contacts, one loss and changed inventory
+PASS recovery 10 912 ticks 15 contacts, one loss and changed inventory
+PASS recovery 11 1186 ticks 24 contacts, one loss and changed inventory
+PASS recovery 12 1265 ticks 26 contacts, one loss and changed inventory
+PASS complete recovery runs 8322 ticks 161 contacts
+PASS independent simulation 6622 ticks 129 contacts. Alternate zero-sweet finish 323 ticks
+

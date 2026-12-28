@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'unsafe-inline' 'unsafe-eval'; style-src 'self' file: 'unsafe-inline'; img-src data: blob:; connect-src 'none'">
+<meta name="theme-color" content="#342037">
+<title>布丁上工记　·　Custard Shift</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="patisserie.css">
+</head>
+<body>
+<div class="paper-pattern" aria-hidden="true"></div>
+<main class="console">
+<header>
+  <div class="logo"><div id="emblem"></div><div><h1>布丁上工记</h1><small>CUSTARD SHIFT</small></div></div>
+  <nav aria-label="主菜单">
+    <button id="atlas" aria-label="打开班表" title="班表 L"><i data-glyph="atlas"></i>班表 <span id="completed">0 / 12</span></button>
+    <button id="audio" aria-label="静音" title="声音 M"><i data-glyph="audio"></i><span>声音</span></button>
+    <button id="guide" title="说明 I" aria-label="游戏说明"><i data-glyph="guide"></i><span>说明</span></button>
+  </nav>
+</header>
+<section class="machine" aria-label="工坊">
+  <div class="scorebar">
+    <div class="course"><b id="serial">01</b><div><small id="book">早班</small><h2 id="name">晨烤小径</h2></div></div>
+    <section class="counters" aria-label="进度">
+      <div><i id="sealIcon"></i><span>烘焙章</span><b id="orders">0/1</b></div>
+      <div><i id="sweetIcon"></i><span>水果糖</span><b id="sweets">0/3</b></div>
+      <div class="time"><i data-glyph="time"></i><b id="clock">00:00.00</b></div>
+    </section>
+    <div class="tools">
+      <button id="restart" aria-label="重新开始" title="重来 R"><i data-glyph="restart"></i></button>
+      <button id="pause" aria-label="暂停" title="暂停 P"><i data-glyph="pause"></i></button>
+    </div>
+  </div>
+  <section id="viewport" aria-label="烘焙工坊画面">
+    <canvas id="kitchen" width="1200" height="675" aria-label="横向平台，A D 移动，空格跳跃，X 急坠"></canvas>
+    <span id="loading">正在温热烤箱…</span>
+    <div class="screen-shade"></div>
+    <div id="here">出发</div><div id="where" hidden></div>
+    <div id="flash" hidden></div>
+    <output id="feedback" role="status" hidden></output>
+    <div id="labPane" hidden>
+      <span id="inspector"></span>
+      <button id="one">推进 1 帧 [.]</button>
+      <button id="five">推进 5 帧 [K]</button>
+      <button id="leaveLab">退出练习</button>
+    </div>
+  </section>
+  <div class="track"><progress id="distance" value="0" max="1000" aria-label="所在位置"></progress></div>
+  <div class="bar">
+    <div class="movement pads" aria-label="水平移动">
+      <button id="goLeft" data-pad="1" aria-label="向左"><i data-glyph="left"></i><kbd>A</kbd></button>
+      <button id="goRight" data-pad="2" aria-label="向右"><i data-glyph="right"></i><kbd>D</kbd></button>
+    </div>
+    <div class="brief"><i data-glyph="bulb"></i><p id="tip"></p></div>
+    <div class="action pads" aria-label="动作">
+      <button id="slam" data-pad="8" aria-label="急坠"><i data-glyph="down"></i>急坠<kbd>X</kbd></button>
+      <button id="leap" data-pad="4" aria-label="跳跃"><i data-glyph="up"></i>跳跃<kbd>空格</kbd></button>
+    </div>
+  </div>
+</section>
+<footer><span id="best"></span><span id="saveText"></span><button id="training"><i data-glyph="lab"></i>逐帧练习</button></footer>
+</main>
+<dialog id="sheet" aria-labelledby="sheetTitle">
+ <div class="ticket"><button id="close" aria-label="关闭"><i data-glyph="cross"></i></button><div id="sheetBody"></div></div>
+</dialog>
+<script src="../engine/cocos-3.12.js"></script>
+<script src="../pantry/courses.js"></script>
+<script src="../pantry/studio.js"></script>
+<script src="../pantry/confection.js"></script>
+<script src="motor.js"></script>
+<script src="entry.js"></script>
+<script src="panorama.js"></script>
+<script src="view.js"></script>
+<script src="shift.js"></script>
+</body>
+</html>

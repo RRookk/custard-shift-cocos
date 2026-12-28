@@ -1,0 +1,13 @@
+PASS 1 337 ticks 5 contacts cake
+PASS 2 396 ticks 7 contacts cake
+PASS 3 431 ticks 8 contacts cake,foam
+PASS 4 440 ticks 11 contacts cake,crisp,foam
+PASS 5 501 ticks 11 contacts cake,crisp,foam
+PASS 6 494 ticks 7 contacts cake,lift
+PASS 7 543 ticks 10 contacts belt,cake,foam
+PASS 8 495 ticks 10 contacts cake,crisp,foam,lift
+PASS 9 600 ticks 13 contacts belt,cake,crisp,foam,lift
+PASS 10 656 ticks 12 contacts belt,cake,crisp,foam,lift
+PASS 11 890 ticks 18 contacts belt,cake,crisp,foam,lift
+PASS 12 839 ticks 17 contacts belt,cake,crisp,foam,lift
+PASS independent simulation 6622 ticks 129 contacts. Alternate zero-sweet finish 323 ticks

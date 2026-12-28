@@ -1,0 +1,11 @@
+$ node --max-old-space-size=96 --check PuddingShift/play/shift.js
+
+
+$ node --max-old-space-size=96 --check PuddingShift/play/panorama.js
+
+
+$ node --max-old-space-size=96 --check PuddingShift/play/view.js
+
+
+$ node --max-old-space-size=96 --check PuddingShift/play/entry.js
+

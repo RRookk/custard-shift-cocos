@@ -1,0 +1,256 @@
+{
+  "startUTC": "2026-12-28T04:33:03+00:00",
+  "playwright": "1.66.1",
+  "python": "3.12.10",
+  "mode": "complete",
+  "checks": [
+    "B01 J01 J11 starter graph, key navigation, touch coordinate and previous button",
+    "B02 J01 J03 J08 J10 runtime graph, muted, right run, pause, resume and restart",
+    "B03 J02 J03 J07 J09 J10 real-time stage 01, five jumps, receipt, next, reload and persistent mute",
+    "B04 J03 J10 schedule, numbered courses, raw frame readout, short and held jump at tick 11",
+    "B05 J02 J04 J05 J06 J07 J09 12 practice clears by keypresses, perfect receipts, no progression leak",
+    "B05R J08 recovery by real keys in practice, fruit 2 to 3 to 2 and final 3 with one death",
+    "B06 J03 J04 J10 portrait, two emulated contacts on the pads and Cocos canvas, touch pause and landscape"
+  ],
+  "screenshots": {
+    "bench.png": {
+      "bytes": 90424,
+      "sha256": "040d0557e5deceff222293f14e55ffd3f952ff05f3aefd11af130a8ea322d47d"
+    },
+    "morning.png": {
+      "bytes": 774229,
+      "sha256": "766ccf6893c2da066efe883b79ef2b3f88e7ef4a01df29bc15762849239f484d"
+    },
+    "receipt.png": {
+      "bytes": 412745,
+      "sha256": "0a7e2cc12fc4abbfb8e3324c3d52b0f528f985b59eeed211e9beb3082f535f2b"
+    },
+    "schedule.png": {
+      "bytes": 412509,
+      "sha256": "135223686cd4e78eebea1dfa01de84e9d9b85a29b97cb906122e19de3d84050a"
+    },
+    "cocoa.png": {
+      "bytes": 774466,
+      "sha256": "107e99afbf2f868799eed8ff22ac2a9ad62480903c8f3b6e13db945d855cd5cd"
+    },
+    "banquet.png": {
+      "bytes": 790222,
+      "sha256": "4ed5657288b661be7722ff22688af4b7bd4d5aa0ab1d765454a9c6a7187cb9c2"
+    },
+    "arc.png": {
+      "bytes": 789087,
+      "sha256": "4718b7469e9c89c28c7b7aa66742957e6fcc52cf9361bc3360e2391ab2d759d4"
+    },
+    "flag.png": {
+      "bytes": 791790,
+      "sha256": "30f0248250a6b925dbb3b76c744734c95c99eabdf5d8e4812aa388cffaf1db84"
+    },
+    "pocket.png": {
+      "bytes": 244602,
+      "sha256": "0f204ffe6f8d718be2619af3c25bde180745e2ccb1b12bd3d7fdd4cb091fa2e7"
+    },
+    "wide.png": {
+      "bytes": 248916,
+      "sha256": "c4386eae68acae7181130749ed310085cc17753df2a9a77acaae84a7377c30a0"
+    }
+  },
+  "outside": [],
+  "errors": [],
+  "practice": [
+    {
+      "id": 1,
+      "frames": 337,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 2,
+      "frames": 396,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 3,
+      "frames": 431,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 4,
+      "frames": 440,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 5,
+      "frames": 501,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 6,
+      "frames": 494,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 7,
+      "frames": 543,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 8,
+      "frames": 495,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 9,
+      "frames": 600,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    },
+    {
+      "id": 10,
+      "frames": 656,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    },
+    {
+      "id": 11,
+      "frames": 890,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    },
+    {
+      "id": 12,
+      "frames": 839,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    }
+  ],
+  "complete": false,
+  "trialSHA256": "449969f9b791be92905a2418082f91528e1b50d232c01589e3728bbbb44c2767",
+  "chrome": "159.0.8154.113",
+  "starter": {
+    "version": "Cocos2d-JS v3.12",
+    "scene": true,
+    "layers": 1,
+    "sprites": 20,
+    "costumes": [],
+    "groups": [],
+    "canvas": [
+      1200,
+      675
+    ]
+  },
+  "scene": {
+    "version": "Cocos2d-JS v3.12",
+    "scene": true,
+    "layers": 1,
+    "sprites": 44,
+    "costumes": [
+      "flan-idle"
+    ],
+    "groups": [
+      "hardware",
+      "platforms",
+      "order",
+      "pudding",
+      "effects",
+      "syrup"
+    ],
+    "canvas": [
+      1200,
+      675
+    ]
+  },
+  "realtimeAttempts": [
+    {
+      "pressX": [
+        228,
+        480,
+        774,
+        1104,
+        1393
+      ]
+    }
+  ],
+  "firstReceipt": [
+    "01　·　晨烤小径",
+    "",
+    "装盒完成",
+    "",
+    "水果糖 3 / 3　·　烘焙章 1 枚"
+  ],
+  "recovery": [
+    {
+      "frame": 145.0,
+      "seals": "1 / 1",
+      "sweets": "2 / 3"
+    },
+    {
+      "frame": 508.0,
+      "seals": "1 / 1",
+      "sweets": "3 / 3"
+    },
+    {
+      "frame": 532.0,
+      "seals": "1 / 1",
+      "sweets": "2 / 3"
+    }
+  ],
+  "recoveryComplete": {
+    "id": 4,
+    "frames": 826,
+    "sweets": "3 / 3",
+    "seals": "1 / 1",
+    "deaths": 1
+  },
+  "touchSample": [
+    5.0,
+    86.125,
+    374.0,
+    -9.0,
+    0.0,
+    0.0
+  ],
+  "singleScene": {
+    "version": "Cocos2d-JS v3.12",
+    "scene": true,
+    "layers": 1,
+    "sprites": 44,
+    "costumes": [
+      "flan-idle"
+    ],
+    "groups": [
+      "hardware",
+      "platforms",
+      "order",
+      "pudding",
+      "effects",
+      "syrup"
+    ],
+    "canvas": [
+      1200,
+      675
+    ]
+  },
+  "failure": "Page.wait_for_function: Timeout 5500ms exceeded.",
+  "endUTC": "2026-12-28T04:34:25+00:00",
+  "disconnected": true,
+  "ownProcessEnded": true
+}

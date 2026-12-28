@@ -1,0 +1,11 @@
+$ node --max-old-space-size=96 --check PuddingShift/start/bench.js
+
+
+$ node --max-old-space-size=96 --check PuddingShift/start/entry.js
+
+
+$ node --max-old-space-size=96 --check PuddingShift/pantry/studio.js
+
+
+$ node --max-old-space-size=96 --check PuddingShift/pantry/confection.js
+

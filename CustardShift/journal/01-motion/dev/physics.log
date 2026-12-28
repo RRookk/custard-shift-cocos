@@ -1,0 +1,7 @@
+$ node --max-old-space-size=96 dev/bench.cjs
+PASS hold 1 height / duration / range from rest 31.25 / 22 / 87.75
+PASS hold 5 height / duration / range from rest 70.25 / 31 / 135
+PASS hold 12 height / duration / range from rest 119.25 / 43 / 198
+PASS hold 30 height / duration / range from rest 126.5 / 45 / 208.5
+PASS 22px dive breaks shell y=408 and lands on lower y=419 in one tick
+PASS ledge grace 1..6 allowed, tick 7 rejected

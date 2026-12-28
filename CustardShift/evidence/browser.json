@@ -1,0 +1,395 @@
+{
+  "startUTC": "2026-12-28T04:36:50+00:00",
+  "playwright": "1.66.1",
+  "python": "3.12.10",
+  "mode": "complete",
+  "checks": [
+    "B07 J01 J10 J11 standalone HTML runtime, rights notice, keyboard and synthetic window blur",
+    "B01 J01 J11 starter graph, key navigation, touch coordinate and previous button",
+    "B02 J01 J03 J08 J10 runtime graph, muted, right run, pause, resume and restart",
+    "B03 J02 J03 J07 J09 J10 real-time stage 01, five jumps, receipt, next, reload and persistent mute",
+    "B04 J03 J10 schedule, numbered courses, raw frame readout, short and held jump at tick 11",
+    "B05 J02 J04 J05 J06 J07 J09 12 practice clears by keypresses, perfect receipts, no progression leak",
+    "B05R J08 recovery by real keys in practice, fruit 2 to 3 to 2 and final 3 with one death",
+    "B06 J03 J04 J10 portrait, two emulated contacts on the pads and Cocos canvas, touch pause and landscape",
+    "B08 J10 denied storage on fresh document, keyboard still advances"
+  ],
+  "screenshots": {
+    "bench.png": {
+      "bytes": 90424,
+      "sha256": "040d0557e5deceff222293f14e55ffd3f952ff05f3aefd11af130a8ea322d47d"
+    },
+    "morning.png": {
+      "bytes": 773447,
+      "sha256": "64fc428fa37bb90ccb237fe08a8e7b36f0a2871f70623ddb4230f59c97527d54"
+    },
+    "receipt.png": {
+      "bytes": 405843,
+      "sha256": "03d4d9afd96448997f03105a7b1c2e2074c7160db673ac0e317164b14cd0b43a"
+    },
+    "schedule.png": {
+      "bytes": 403181,
+      "sha256": "9776ea94353a1c9ef2d3a7403cf62ed02ba55aac288d0d59edefafc70cfd5bd6"
+    },
+    "cocoa.png": {
+      "bytes": 773898,
+      "sha256": "7fe79ad60cdc68f7a7bc097c6d265ebd10cfcde52b01abe1fc14e271434b96f7"
+    },
+    "banquet.png": {
+      "bytes": 780173,
+      "sha256": "8a451aeac0f443fb17fb7d1585268e8db10ca86b063864d83a92f2dac264a130"
+    },
+    "arc.png": {
+      "bytes": 778271,
+      "sha256": "f46145ab9437559224237e4189d99d0700d7cf1432da91c739fe41c655c29880"
+    },
+    "flag.png": {
+      "bytes": 780892,
+      "sha256": "196207d8fa6772e933e7cb5c5e7f4c5489ff5a109d2ff56c23963a9ce90dc8ab"
+    },
+    "pocket.png": {
+      "bytes": 244532,
+      "sha256": "c0037993f5aec90ea5c8d4d65f5c893be865608b4be212c5839201b8b1d54797"
+    },
+    "wide.png": {
+      "bytes": 253211,
+      "sha256": "cbfd8e4db997fc0f2c8e08f47af9bfb91cc5ac4d01b3440c6d0aa8418c01ded0"
+    }
+  },
+  "outside": [],
+  "errors": [],
+  "practice": [
+    {
+      "id": 1,
+      "frames": 337,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 2,
+      "frames": 396,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 3,
+      "frames": 431,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 4,
+      "frames": 440,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 5,
+      "frames": 501,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 6,
+      "frames": 494,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 7,
+      "frames": 543,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 8,
+      "frames": 495,
+      "sweets": "3 / 3",
+      "seals": "1 / 1",
+      "deaths": 0
+    },
+    {
+      "id": 9,
+      "frames": 600,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    },
+    {
+      "id": 10,
+      "frames": 656,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    },
+    {
+      "id": 11,
+      "frames": 890,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    },
+    {
+      "id": 12,
+      "frames": 839,
+      "sweets": "3 / 3",
+      "seals": "2 / 2",
+      "deaths": 0
+    }
+  ],
+  "complete": true,
+  "trialSHA256": "c718754f02280a00817b71393e74966088ab3cdd93a968dab2deee06ee1a8c25",
+  "chrome": "159.0.8154.113",
+  "singleScene": {
+    "version": "Cocos2d-JS v3.12",
+    "scene": true,
+    "layers": 1,
+    "sprites": 44,
+    "costumes": [
+      "flan-idle"
+    ],
+    "groups": [
+      "hardware",
+      "platforms",
+      "order",
+      "pudding",
+      "effects",
+      "syrup"
+    ],
+    "canvas": [
+      1200,
+      675
+    ]
+  },
+  "starter": {
+    "version": "Cocos2d-JS v3.12",
+    "scene": true,
+    "layers": 1,
+    "sprites": 20,
+    "costumes": [],
+    "groups": [],
+    "canvas": [
+      1200,
+      675
+    ]
+  },
+  "scene": {
+    "version": "Cocos2d-JS v3.12",
+    "scene": true,
+    "layers": 1,
+    "sprites": 44,
+    "costumes": [
+      "flan-idle"
+    ],
+    "groups": [
+      "hardware",
+      "platforms",
+      "order",
+      "pudding",
+      "effects",
+      "syrup"
+    ],
+    "canvas": [
+      1200,
+      675
+    ]
+  },
+  "layout": {
+    "desktop": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "scroll": [
+        1440,
+        940
+      ],
+      "footer": [
+        124,
+        896,
+        1316,
+        926
+      ],
+      "field": [
+        132,
+        150,
+        1308,
+        812
+      ],
+      "pads": [
+        132,
+        817,
+        1308,
+        888
+      ],
+      "header": [
+        124,
+        12,
+        1316,
+        88
+      ]
+    },
+    "portrait": {
+      "viewport": [
+        390,
+        844
+      ],
+      "scroll": [
+        390,
+        844
+      ],
+      "footer": [
+        8,
+        708,
+        382,
+        738
+      ],
+      "field": [
+        14,
+        213,
+        376,
+        575
+      ],
+      "pads": [
+        14,
+        580,
+        376,
+        702
+      ],
+      "header": [
+        8,
+        106,
+        382,
+        160
+      ]
+    },
+    "landscape": {
+      "viewport": [
+        844,
+        390
+      ],
+      "scroll": [
+        844,
+        390
+      ],
+      "footer": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "field": [
+        199,
+        46,
+        645,
+        296
+      ],
+      "pads": [
+        199,
+        301,
+        645,
+        372
+      ],
+      "header": [
+        796,
+        16,
+        836,
+        148
+      ]
+    },
+    "laptop": {
+      "viewport": [
+        1366,
+        768
+      ],
+      "scroll": [
+        1366,
+        768
+      ],
+      "footer": [
+        194,
+        729,
+        1172,
+        754
+      ],
+      "field": [
+        200,
+        119,
+        1166,
+        662
+      ],
+      "pads": [
+        200,
+        667,
+        1166,
+        723
+      ],
+      "header": [
+        194,
+        12,
+        1172,
+        67
+      ]
+    }
+  },
+  "realtimeAttempts": [
+    {
+      "pressX": [
+        212,
+        469,
+        753,
+        1094,
+        1362
+      ]
+    }
+  ],
+  "firstReceipt": [
+    "01　·　晨烤小径",
+    "",
+    "装盒完成",
+    "",
+    "水果糖 3 / 3　·　烘焙章 1 枚"
+  ],
+  "recovery": [
+    {
+      "frame": 145.0,
+      "seals": "1 / 1",
+      "sweets": "2 / 3"
+    },
+    {
+      "frame": 508.0,
+      "seals": "1 / 1",
+      "sweets": "3 / 3"
+    },
+    {
+      "frame": 532.0,
+      "seals": "1 / 1",
+      "sweets": "2 / 3"
+    }
+  ],
+  "recoveryComplete": {
+    "id": 4,
+    "frames": 826,
+    "sweets": "3 / 3",
+    "seals": "1 / 1",
+    "deaths": 1
+  },
+  "touchSample": [
+    5.0,
+    86.125,
+    374.0,
+    -9.0,
+    0.0,
+    0.0
+  ],
+  "endUTC": "2026-12-28T04:37:25+00:00",
+  "disconnected": true,
+  "ownProcessEnded": true
+}

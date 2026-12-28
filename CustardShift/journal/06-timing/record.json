@@ -1,0 +1,52 @@
+{
+  "stage": "06-timing",
+  "captured": "2026-12-28T12:31:43+08:00",
+  "change": "第二班的首个夹口在横坐标达到 155 时仅容许 6 帧跳键，作为教学段过于苛刻。将倒挂尖糖从 y＝260 提到 y＝226，复测固定提示点和按键区间。补入给评审看的按键练习卡。",
+  "observation": "528 个有限样本中通过夹口的从 22 个增到 112 个。指定提示点可按 6 至 12 帧，持续长按仍会撞顶。第一班五次起跳各取五档偏移的 3125 组均可满收集。修改后重新核对 22 条完整输入、18 项自动预设与评分器故障注入。",
+  "files": {
+    "pantry/courses.js": {
+      "bytes": 6606,
+      "sha256": "6bb4c8de88337529d3d72ea998b70814de1614740101d86270a7316442f7d39d"
+    },
+    "assess/routes.cjs": {
+      "bytes": 12688,
+      "sha256": "78a8a0fc28fff7edbdbb4ff9e2a87e3aff1b8ada5fbe536b761ac5ea5414b573"
+    },
+    "assess/windows.cjs": {
+      "bytes": 1893,
+      "sha256": "88f30fd42bd0426744dc3046621e9c66be0475e407748cb97399ec8285e579b4"
+    },
+    "assess/cards.cjs": {
+      "bytes": 3128,
+      "sha256": "77f23e5dedb99b87438665f78211eb6f3c07b46c7686ee24d4a2f3924be14e6b"
+    },
+    "assess/proof.md": {
+      "bytes": 6024,
+      "sha256": "c0225659510389f411c40dcae8366bcb5bfe26e0addddd41eb7eb770140111cb"
+    },
+    "evidence/logic.log": {
+      "bytes": 5969,
+      "sha256": "8fd046edb3c98aaacef9a51facecf1343c693a08500f6523c78c34e5c55abc23"
+    },
+    "dev/judge.log": {
+      "bytes": 292,
+      "sha256": "f1115f25f42373127e719539f71f0fb16e5c4da6c1bd2c157464432c166839b0"
+    },
+    "assess/browser.py": {
+      "bytes": 18417,
+      "sha256": "098bf02154a368baa5593361bbb5960f7053981eec628e3e055359c8f286e4ab"
+    },
+    "brief/controls.md": {
+      "bytes": 10378,
+      "sha256": "4545276781e9470769698a37638316ea7d9c5f92ecb6870b7720872910f23b2b"
+    },
+    "brief/rubric.md": {
+      "bytes": 7762,
+      "sha256": "11e08c77068a52f09fc76c2b57a2d7d3bbffffbf2a9f863c26ba595340eba3de"
+    },
+    "brief/agent.md": {
+      "bytes": 5787,
+      "sha256": "8e7e186d2a2f341880c8cee89dcdf5a8581f498fc57443a54b2c50c093afa1c0"
+    }
+  }
+}

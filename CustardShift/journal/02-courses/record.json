@@ -1,0 +1,40 @@
+{
+  "stage": "02-courses",
+  "captured": "2026-12-28T12:03:25+08:00",
+  "change": "重画第二班的糖晶夹口，增加朝下尖糖。把第十一关上层烘焙章移至需主动回头弹起的台面，调整升降托盘的初相位。",
+  "observation": "Node 以普通四键输入生成 12 条无死亡满收集走法。独立 Python 有理数程序核对 6622 帧、129 次接触和全部事件。首关另有 323 帧不吃水果糖的合规路线。",
+  "files": {
+    "play/motor.js": {
+      "bytes": 10804,
+      "sha256": "1a59a804196fc0639d1112e1bf2f401ba414a1da4991f9f2c3850981d6d6d293"
+    },
+    "pantry/courses.js": {
+      "bytes": 6606,
+      "sha256": "605d46c1329a51ff22bdaa129ca46287442f4d37f6c2337e31b82b656d330c2d"
+    },
+    "assess/routes.cjs": {
+      "bytes": 12545,
+      "sha256": "d6e5571180911f63f0501a487d6846c5dfe4d1be311b510b802dbab345815a0b"
+    },
+    "assess/verify-motion.py": {
+      "bytes": 7303,
+      "sha256": "12611eded30cc6967714727987168ad0cf91c9385ea44a1f1dffd992e1484b5e"
+    },
+    "assess/alternate.json": {
+      "bytes": 688,
+      "sha256": "789c2c685dff82d3a3cbdacb8e3406131adca5fdbced0b3922a616e24d748127"
+    },
+    "assess/witness.json": {
+      "bytes": 39883,
+      "sha256": "1967571dd38ce7ec168d3a7dc91a2097a1e024014b44818f16ba259527f91ebd"
+    },
+    "dev/path.log": {
+      "bytes": 856,
+      "sha256": "cca0b3a1ad4429ad0ad47faa92e6a2197fe6430eb5e2e5b7bb7f551a7859be3f"
+    },
+    "dev/independent.log": {
+      "bytes": 640,
+      "sha256": "4f21a25379c3985a3c3a5edd67340c4557ed9ee5f2181a35f40b8b0b9d7b0b4a"
+    }
+  }
+}

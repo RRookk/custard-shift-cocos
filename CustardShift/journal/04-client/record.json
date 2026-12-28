@@ -1,0 +1,40 @@
+{
+  "stage": "04-client",
+  "captured": "2026-12-28T12:18:12+08:00",
+  "change": "接入 Cocos 场景、可适配屏宽的镜头和触摸分区。用同一个运动内核实现正常班次与不记入成绩的逐帧练习。",
+  "observation": "客户端脚本的 Node 语法检查通过。单页首次生成并核对引擎与内嵌协议原文。尚未在浏览器中查看画面或按键。",
+  "files": {
+    "play/index.html": {
+      "bytes": 4132,
+      "sha256": "b60d66ed8824d39d687b2b75772d9ae59134029448c92400b69fac68c8e2f93f"
+    },
+    "play/patisserie.css": {
+      "bytes": 14184,
+      "sha256": "c4ec8a4653b66ac1b036f0d18dfaba293c76b269aab74e362566bc6193feac99"
+    },
+    "play/shift.js": {
+      "bytes": 17632,
+      "sha256": "95bd96cbaad23ed489125334c9b13769443aa6bdc4d99365295145b3e3ec6bef"
+    },
+    "play/panorama.js": {
+      "bytes": 9204,
+      "sha256": "89de4ba4d35b46b1157627f946d479ec195a0d6c6f4f065c69084c195dbdfc43"
+    },
+    "play/view.js": {
+      "bytes": 11272,
+      "sha256": "cd986c99bd0f1fb7d578a58970e486272d79688d28299f517f2d09ce6a61f74a"
+    },
+    "play/entry.js": {
+      "bytes": 2222,
+      "sha256": "491a3c77bc5f1e72ab3b20f232563b7db09087ec7108551a2c8a18d2df86379b"
+    },
+    "tools/export.py": {
+      "bytes": 3583,
+      "sha256": "5b49176b2106610af0bfdc3d0490087308a0eb96d436b8dbb41e30b107c0cde3"
+    },
+    "dev/client.log": {
+      "bytes": 273,
+      "sha256": "6d48039809dd2d86cb8728b417cb52532f61cde542fe4d6666467c41bffab9cd"
+    }
+  }
+}

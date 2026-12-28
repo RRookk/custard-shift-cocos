@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src file: 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'">
+<title>布丁上工记 · 备料台</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 "Microsoft YaHei",system-ui,sans-serif;background:#302337;color:#fff1ce;margin:0}
+main{padding:18px;width:min(100%,1060px);margin:0 auto}
+header,footer,nav{display:flex;align-items:center;gap:11px;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:24px;margin:8px 0}small{color:#ffc779;font-size:13px;letter-spacing:.12em}
+button{font:inherit;color:#fff0d1;background:#533749;border-radius:9px;border:1px solid #8e6071;padding:6px 14px;cursor:pointer}
+button:hover{background:#7f4452}button:focus-visible,canvas:focus-visible{outline:3px solid #fca965}
+#viewport{margin:14px 0;overflow:hidden;aspect-ratio:16/9;box-shadow:0 0 0 3px #ac7572;border-radius:10px}
+#Cocos2dGameContainer,#kitchen{width:100%!important;height:100%!important;display:block;touch-action:none}#kitchen{cursor:crosshair}
+output{color:#7fe5d1}p{color:#d2bbc4;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><small>备料台　·　CUSTARD SHIFT</small><h1 id="batch">加载素材</h1></div>
+<nav><button id="previous">上一班</button><button id="next">下一班</button></nav>
+</header>
+<div id="viewport"><canvas width="1200" height="675" id="kitchen" aria-label="关卡测量图，点击读取世界坐标"></canvas></div>
+<footer><output id="meter">准备 Cocos</output>
+  <nav><button id="left">左移</button><button id="right">右移</button></nav>
+</footer>
+<p>按左右键移动视窗，上下键切换班次。点击图面读取设计坐标。这里仅显示起点、静态素材和轨道端点，移动平台按原始端点展示。请自行实现碰撞、运动、收集、重生及装盒判定。</p>
+</main>
+<script src="../engine/cocos-3.12.js"></script>
+<script src="../pantry/courses.js"></script>
+<script src="../pantry/studio.js"></script>
+<script src="../pantry/confection.js"></script>
+<script src="bench.js"></script>
+</body>
+</html>

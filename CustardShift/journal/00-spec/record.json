@@ -1,0 +1,20 @@
+{
+  "stage": "00-spec",
+  "captured": "2026-12-28T11:56:36+08:00",
+  "change": "先写清平台跳跃的测量口径、材质相互作用和交付范围。",
+  "observation": "核对了本地 Cocos2d-JS 引擎来源索引、75 段源码和原许可。此阶段只有题面和草案。",
+  "files": {
+    "brief/demand.md": {
+      "bytes": 3888,
+      "sha256": "424270ad2e0947642e681d055f4560d6948868c4ec4c805cd57127486a2b9279"
+    },
+    "brief/concept.md": {
+      "bytes": 1722,
+      "sha256": "1b5e157f082572a8fbc684bf3d278135991f188c56a7abee8c0fceb708dd4041"
+    },
+    "dev/vendor.log": {
+      "bytes": 148,
+      "sha256": "4968a3f827a6e695c9d1877870eb36b8ebda62f062ae382a43421bd88016093a"
+    }
+  }
+}

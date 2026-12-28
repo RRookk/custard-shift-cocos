@@ -1,0 +1,32 @@
+{
+  "stage": "03-pantry",
+  "captured": "2026-12-28T12:07:11+08:00",
+  "change": "搭建可独立分发的 Cocos 备料台，让开发者看清题板起点、原始素材、托盘端点和世界坐标。",
+  "observation": "Cocos 启动桥、布丁与五类平台纹理、起始样例和接口桩均通过语法检查。页面输入和渲染尚待浏览器验证。",
+  "files": {
+    "pantry/studio.js": {
+      "bytes": 4457,
+      "sha256": "a80ce3ef45f0d3d0549c082cf80d5f4fbd44cbe1dec4ccf31bb8e7a5b6ddb222"
+    },
+    "pantry/confection.js": {
+      "bytes": 10266,
+      "sha256": "64babdc28ad1c43fe0640d5328b6c36799413d6d3e31d8560e491b859dfc20a5"
+    },
+    "start/index.html": {
+      "bytes": 2304,
+      "sha256": "f3636fac53e90759475fefd2b8f39cc4902dbf1bd93a0f6e65dfa5c83f7355d5"
+    },
+    "start/bench.js": {
+      "bytes": 3042,
+      "sha256": "9b5499655bd0ff47cb79f2539a4bd74d72fc2a58e4800b1e42bd2bcafce2f874"
+    },
+    "start/entry.js": {
+      "bytes": 431,
+      "sha256": "98d97123b36641278362a5ccecabd8ada50792a9823a4a0c60842ec945a05a20"
+    },
+    "dev/sampler.log": {
+      "bytes": 283,
+      "sha256": "1a9831f56071e317f5678cbac15241d50e8cb9b9842b5e9be92d5ba751b8ecbf"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+PASS reference 18 automated, 8 unscored
+PASS unimplemented adapter 0, no accidental credit
+PASS null review left pending
+PASS scoring branch and hard gates checked with synthetic reviews only
+PASS fault caught by T03
+PASS fault caught by T04
+PASS fault caught by T06
+PASS fault caught by T12

@@ -1,0 +1,48 @@
+{
+  "stage": "08-acceptance",
+  "captured": "2026-12-28T12:38:51+08:00",
+  "change": "将实时输入、纯练习、复活分支、窄屏及离线独立页分开验证。两份包采用同一份原始需求和公开起始材料，正式成绩与练习相互独立。",
+  "observation": "受控复查完成。真实键盘首关满收集，逐帧练习 12 关全过，第四班一次失误后重新装盒。四种视口的布局、两点触控模拟、静音、进度和拒绝存储通过。进程已退出。独立评审分数保持空白。",
+  "files": {
+    "evidence/browser.json": {
+      "bytes": 7359,
+      "sha256": "18bbf933f40282e5b7bbae52e6071b5fa494e26fe1fc4a1710266b2841eda9fc"
+    },
+    "evidence/README.md": {
+      "bytes": 4708,
+      "sha256": "b80a42c7b1a274c2d440aec7df7d67028cbcaa2c9ac468f020f4eddc3a35f9b1"
+    },
+    "tools/verify.py": {
+      "bytes": 5601,
+      "sha256": "a95df01b95744a76836e9c252d95a0d9f00cd0f1106043534fe05c9442e0c211"
+    },
+    "tools/release.py": {
+      "bytes": 2946,
+      "sha256": "d44182f8ff4a3307450a3b2e04abd3cec1bcda427344b7bd99acd24c599753a6"
+    },
+    "tools/export.py": {
+      "bytes": 3583,
+      "sha256": "5b49176b2106610af0bfdc3d0490087308a0eb96d436b8dbb41e30b107c0cde3"
+    },
+    "brief/review.blank.json": {
+      "bytes": 427,
+      "sha256": "b94a122e07486ab5632993b3873d90ede8ea0be4a0ea5bde30c50e53a7fee0ef"
+    },
+    "brief/rules.json": {
+      "bytes": 3957,
+      "sha256": "55ecae88e890020d6b5df36db7d278069af613128e0020f5a04cf2a4e5576a65"
+    },
+    "ENVIRONMENT.md": {
+      "bytes": 3466,
+      "sha256": "42d053c16d256bd880a008f0e45e3adbabbcd72e20003a3fd4b6a606a19b0bfa"
+    },
+    "TERMS.md": {
+      "bytes": 3084,
+      "sha256": "7be2cb02db092414f52241a8ae50d646490d7651cff8fe489ffdad559a68af40"
+    },
+    "README.md": {
+      "bytes": 5794,
+      "sha256": "eddda80c9a45eb9243cc41e86434ae1d9f4def5d317f110ca9ad3a24594d2381"
+    }
+  }
+}

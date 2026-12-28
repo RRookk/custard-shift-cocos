@@ -1,0 +1,14 @@
+$ node --max-old-space-size=96 PuddingShift/assess/routes.cjs
+PASS 1 ticks 337 leaps 5 dives 0 bounces 0 breaks 0 picks 4
+PASS 2 ticks 396 leaps 7 dives 0 bounces 0 breaks 0 picks 4
+PASS 3 ticks 431 leaps 6 dives 2 bounces 2 breaks 0 picks 4
+PASS 4 ticks 440 leaps 8 dives 3 bounces 1 breaks 2 picks 4
+PASS 5 ticks 501 leaps 7 dives 2 bounces 2 breaks 2 picks 4
+PASS 6 ticks 494 leaps 7 dives 0 bounces 0 breaks 0 picks 4
+PASS 7 ticks 543 leaps 9 dives 1 bounces 1 breaks 0 picks 4
+PASS 8 ticks 495 leaps 8 dives 2 bounces 1 breaks 1 picks 4
+PASS 9 ticks 600 leaps 9 dives 2 bounces 1 breaks 3 picks 5
+PASS 10 ticks 656 leaps 10 dives 1 bounces 1 breaks 1 picks 5
+PASS 11 ticks 890 leaps 14 dives 3 bounces 2 breaks 2 picks 5
+PASS 12 ticks 839 leaps 12 dives 2 bounces 2 breaks 3 picks 5
+PASS 12 complete runs, ticks 6622 zero falls, all orders and sweets

@@ -1,0 +1,32 @@
+{
+  "stage": "07-interface",
+  "captured": "2026-12-28T12:37:16+08:00",
+  "change": "首轮图形测试的页脚紧贴底边。练习与复活通过后，独立单页的一次位置等待在 5.5 秒超时，留下现场和错误报告。缩减桌面及横屏占高、补充遗漏章的重开提示，改为优先冷启动单页，增加等待上限、水平和垂直视口检查。",
+  "observation": "首轮 B01 至 B06 通过，包括十二条逐帧路线和一次复活。首轮 B07 未得完整结果，不能判通过。复查轮已观察到单页冷启动、独立键盘和失焦暂停通过。1440 × 940 页脚末端在 926 像素处。历史浏览器报告保留原有全部截图摘要，仅随这个阶段附首屏和超时现场两张原图。",
+  "files": {
+    "dev/qa01/browser.json": {
+      "bytes": 5490,
+      "sha256": "e2ec63ca781863898a37acb575e38f0281f38902a3929c0dedaebb1e0e778230"
+    },
+    "dev/qa01/morning.png": {
+      "bytes": 774229,
+      "sha256": "766ccf6893c2da066efe883b79ef2b3f88e7ef4a01df29bc15762849239f484d"
+    },
+    "dev/qa01/diagnostic.png": {
+      "bytes": 774062,
+      "sha256": "b6ca3a59506f72538370ec94387b29d7a4e29c82aae45dcb9e11b6c47c8521bf"
+    },
+    "play/patisserie.css": {
+      "bytes": 14184,
+      "sha256": "6880f8f717fe0e19c4dc8737c0e16199e52470e64cc3f6f1fa6c0379d95c1d8e"
+    },
+    "play/shift.js": {
+      "bytes": 17695,
+      "sha256": "08c322548431a3192887252dec7cfb05d8fbaa4b01b038cc8b166b15d78657d3"
+    },
+    "assess/browser.py": {
+      "bytes": 19491,
+      "sha256": "49196d7c2dc99185fc5e35c83f7d95d5ddd3cd3a6420b7c20de801352c23e896"
+    }
+  }
+}

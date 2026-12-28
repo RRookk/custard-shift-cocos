@@ -1,0 +1,60 @@
+{
+  "stage": "05-recovery",
+  "captured": "2026-12-28T12:24:11+08:00",
+  "change": "初版复活试验在亮旗后立即直走进锅内。九关的背包位掩码完全没有变化，即使忘记恢复背包也可能通过。改成先继续玩到取得新物品、尽量破坏新薄层，再搜索出局输入和重生续行。",
+  "observation": "12 条无失误线路仍为 6622 帧。新增 9 条重生后重新收齐的线路 8322 帧，逐条确认出局前背包与旗前不同，Python 分数运算独立复算 161 次接触。18 项自动预设通过，未录入试玩得分。另用人为修改规则的负例核验评分器。",
+  "files": {
+    "assess/grade.cjs": {
+      "bytes": 4244,
+      "sha256": "2ca3c49feedc7a4516abb49fb972db17d723a50d1c2dbc10b0a402a8546e86e4"
+    },
+    "assess/recovery.cjs": {
+      "bytes": 3578,
+      "sha256": "2717dfbae26e23a816a58c3b4075226c66eebfbd4864d0f302867caddd135d06"
+    },
+    "assess/recovery.json": {
+      "bytes": 46542,
+      "sha256": "6f5b8733be0aa27373b05ff4dc2ae40a2474e887bc2c03899af4c2634a1c58e1"
+    },
+    "assess/routes.cjs": {
+      "bytes": 12688,
+      "sha256": "4a97de851145c8580f6daa331ad1e3f354baf78cda6a8e9e099af7a64a8416ef"
+    },
+    "assess/verify-motion.py": {
+      "bytes": 9099,
+      "sha256": "5c442a6c6966d90297a275bcf6919bedb9dc621d403f3e8de986762ee1045590"
+    },
+    "assess/perturb.cjs": {
+      "bytes": 1466,
+      "sha256": "e0a525fa3406bb4a629c85bd809373c808f1bab898d4a3565ea9d65e735141e4"
+    },
+    "start/probes.cjs": {
+      "bytes": 8407,
+      "sha256": "872b0c2616eb0bb0984adacac31789cb25692d06595fafe768da90e27c656134"
+    },
+    "brief/rules.json": {
+      "bytes": 3957,
+      "sha256": "55ecae88e890020d6b5df36db7d278069af613128e0020f5a04cf2a4e5576a65"
+    },
+    "brief/presets.json": {
+      "bytes": 7781,
+      "sha256": "f1814e94966cb24be2b4048177e708261114c50ace3a2733faea3a4ee84bb0c1"
+    },
+    "evidence/logic.log": {
+      "bytes": 5498,
+      "sha256": "027e6769c86cf27fd96f7447d86621ad6190570c8978ab95a2ef6149de96b543"
+    },
+    "dev/early-recovery.json": {
+      "bytes": 35232,
+      "sha256": "af4ceb630ebfe27bdf948a93c547431c2ff86bd4bf15d2f35514c353b43dd055"
+    },
+    "dev/judge.log": {
+      "bytes": 292,
+      "sha256": "f1115f25f42373127e719539f71f0fb16e5c4da6c1bd2c157464432c166839b0"
+    },
+    "dev/regress.py": {
+      "bytes": 2866,
+      "sha256": "1d91cebab668ddddabc53990da5c986bf9e185f35f72e7e2b79e4c590b0a25a5"
+    }
+  }
+}
